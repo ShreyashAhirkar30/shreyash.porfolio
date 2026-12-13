@@ -1,2 +1,2 @@
-# shreyash.porfolio
+# shreyash.portfolio
 Portfolio website
