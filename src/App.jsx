@@ -188,21 +188,36 @@ function App() {
               <Cloud size={84} strokeWidth={1.15} />
               <span>cloud-native</span>
             </div>
-            <div className="featured-project-card">
+            <div className="featured-project-card task-document-project-card">
               <div className="featured-project-top">
                 <span className="featured-project-dot" />
                 FEATURED PROJECT
-                <ArrowUpRight size={15} />
+              </div>
+              <span className="featured-project-type">AWS · 3-TIER ARCHITECTURE</span>
+              <h3>Task Document Management</h3>
+              <p>A highly available React, Node.js, RDS, and S3 web application on AWS.</p>
+              <a
+                href="https://github.com/ShreyashAhirkar30/task-document-webapp-3tier-aws"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View repository <ArrowRight size={13} />
+              </a>
+            </div>
+            <div className="featured-project-card quickloan-project-card">
+              <div className="featured-project-top">
+                <span className="featured-project-dot" />
+                FEATURED PROJECT
               </div>
               <span className="featured-project-type">AWS · WEB APPLICATION</span>
               <h3>QuickLoan</h3>
-              <p>Explore the source code and project details on GitHub.</p>
+              <p>A quick loan web application deployment and implementation on AWS.</p>
               <a
                 href="https://github.com/ShreyashAhirkar30/quickloan-project-aws-webapp"
                 target="_blank"
                 rel="noreferrer"
               >
-                View repository <ArrowRight size={14} />
+                View repository <ArrowRight size={13} />
               </a>
             </div>
             <div className="visual-label label-left"><span /> automated</div>

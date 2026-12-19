@@ -338,6 +338,8 @@ body { background: var(--bg); color: var(--text); }
 .featured-project-card p { margin: 0 0 13px; color: #a0afc3; font-size: 11px; line-height: 1.65; }
 .featured-project-card > a { display: inline-flex; align-items: center; gap: 7px; color: #5bd6ed; font-size: 11px; font-weight: 600; }
 .featured-project-card > a:hover { color: #f3a15e; }
+.task-document-project-card { transform: translateY(-55px); }
+.quickloan-project-card { right: auto; bottom: 38px; left: 0; }
 .section-heading h2 { font-size: clamp(35px, 4.2vw, 48px); }
 .about-lead { font-size: 23px; }
 .about-details { font-size: 15px; }
