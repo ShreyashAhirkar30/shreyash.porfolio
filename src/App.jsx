@@ -47,6 +47,16 @@ const projects = [
     icon: Cloud,
     link: "https://github.com/ShreyashAhirkar30/quickloan-project-aws-webapp",
   },
+  {
+    number: "02",
+    name: "Task Document Management",
+    type: "AWS 3-TIER ARCHITECTURE",
+    description:
+      "A highly available task and document management application built with React, NGINX, Node.js, MySQL RDS, and Amazon S3 across a VPC with public and private tiers.",
+    tools: ["AWS", "React", "Node.js", "NGINX", "MySQL RDS", "Amazon S3"],
+    icon: Server,
+    link: "https://github.com/ShreyashAhirkar30/task-document-webapp-3tier-aws",
+  },
 ];
 
 const filters = ["All", "Cloud", "Containers", "Infrastructure", "CI / CD", "Systems", "Automation", "Observability", "Code Quality", "Build Tools", "Version Control", "Networking"];
@@ -271,7 +281,7 @@ function App() {
           <SectionHeading eyebrow="PRACTICAL EXPERIENCE" title="Projects &" accent="cloud labs." />
           <div className="projects-intro">
             <p>Explore my featured AWS web application and its implementation on GitHub.</p>
-            <span className="project-count">01 FEATURED PROJECT</span>
+            <span className="project-count">02 FEATURED PROJECTS</span>
           </div>
           <div className="project-list">
             {projects.map((project) => {
